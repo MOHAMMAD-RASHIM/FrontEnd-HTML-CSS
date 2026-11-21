@@ -8,7 +8,9 @@ const greet = {
   name: "Rahman",
   age: 22,
   fun: () => {
-    console.log(this.name);
+    let name = "Raheem";
+    console.log(this.name); // undefined
+    console.log(this); // empty object
   },
 };
 greet.fun();
